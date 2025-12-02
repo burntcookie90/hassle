@@ -51,7 +51,7 @@ kotlin {
                 implementation("org.jetbrains.kotlinx:atomicfu:0.22.0")
                 implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")
                 implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.4.1")
-                implementation("org.slf4j:slf4j-simple:2.0.7")
+                implementation("org.slf4j:slf4j-simple:2.0.17")
                 api("co.touchlab:kermit:$kermitVersion")
                 api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.5.1")
             }
