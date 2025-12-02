@@ -6,7 +6,7 @@ val kermitVersion: String by project
 val ktorVersion: String by project
 
 plugins {
-    kotlin("multiplatform") version "1.9.10"
+    kotlin("multiplatform") version "2.2.21"
     kotlin("plugin.serialization") version "1.9.10"
     id("com.vanniktech.maven.publish") version "0.25.3"
     id("io.gitlab.arturbosch.detekt") version "1.23.0"
